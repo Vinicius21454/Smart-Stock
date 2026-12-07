@@ -1,0 +1,238 @@
+
+.categories {
+    width: 100%;
+}
+
+/* Cabeçalho */
+.categories-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-bottom: 30px;
+}
+
+.categories-header h1 {
+    color: #1E293B;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.categories-header p {
+    color: #64748B;
+    font-size: 14px;
+}
+
+/* Formulário */
+.category-form {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.category-form input {
+    flex: 1;
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 14px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.category-form input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+/* Botões do formulário */
+.btn-save-category,
+.btn-cancel-category {
+    height: 43px;
+    padding: 0 18px;
+    border: none;
+    border-radius: 8px;
+    font-size: 13px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: 0.2s;
+    white-space: nowrap;
+}
+
+.btn-save-category {
+    background-color: #2563EB;
+    color: #FFFFFF;
+}
+
+.btn-save-category:hover {
+    background-color: #1D4ED8;
+}
+
+.btn-cancel-category {
+    background-color: #E2E8F0;
+    color: #334155;
+}
+
+.btn-cancel-category:hover {
+    background-color: #CBD5E1;
+}
+
+/* Pesquisa */
+.categories-search {
+    background-color: #FFFFFF;
+    padding: 20px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    margin-bottom: 15px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+}
+
+.categories-search input {
+    width: 100%;
+    height: 43px;
+    padding: 0 12px;
+    border: 1px solid #CBD5E1;
+    border-radius: 8px;
+    font-size: 13px;
+    outline: none;
+    transition: 0.2s;
+}
+
+.categories-search input:focus {
+    border-color: #2563EB;
+    box-shadow: 0 0 0 3px rgba(37, 99, 235, 0.10);
+}
+
+.categories-search input::placeholder {
+    color: #94A3B8;
+}
+
+/* Resultado da pesquisa */
+.categories-results {
+    display: flex;
+    justify-content: flex-end;
+    margin-bottom: 15px;
+    color: #64748B;
+    font-size: 13px;
+}
+
+/* Lista de categorias */
+.categories-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.category-card {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #FFFFFF;
+    padding: 20px 24px;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.03);
+    transition: 0.2s;
+}
+
+.category-card:hover {
+    border-color: #CBD5E1;
+    transform: translateY(-2px);
+}
+
+/* Informações da categoria */
+.category-info {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+.category-info span {
+    color: #1E293B;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.category-info small {
+    color: #64748B;
+    font-size: 12px;
+}
+
+/* Ações */
+.category-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.btn-edit-category,
+.btn-delete-category {
+    padding: 9px 14px;
+    border: none;
+    border-radius: 7px;
+    cursor: pointer;
+    font-size: 12px;
+    font-weight: 600;
+    transition: 0.2s;
+}
+
+.btn-edit-category {
+    background-color: #EFF6FF;
+    color: #2563EB;
+}
+
+.btn-edit-category:hover {
+    background-color: #DBEAFE;
+}
+
+.btn-delete-category {
+    background-color: #FEF2F2;
+    color: #DC2626;
+}
+
+.btn-delete-category:hover {
+    background-color: #FEE2E2;
+}
+
+/* Lista vazia */
+.categories-empty {
+    color: #64748B;
+    text-align: center;
+    padding: 30px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+}
+
+/* Responsividade */
+@media (max-width: 768px) {
+    .category-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .category-form input,
+    .category-form button {
+        width: 100%;
+    }
+
+    .category-card {
+        align-items: flex-start;
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .category-actions {
+        width: 100%;
+    }
+
+    .category-actions button {
+        flex: 1;
+    }
+}

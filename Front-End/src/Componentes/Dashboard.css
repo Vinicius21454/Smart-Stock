@@ -1,0 +1,122 @@
+
+.dashboard {
+    width: 100%;
+}
+
+.dashboard-header {
+    margin-bottom: 30px;
+}
+
+.dashboard-header h1 {
+    color: #1E293B;
+    font-size: 28px;
+    margin-bottom: 8px;
+}
+
+.dashboard-header p {
+    color: #64748B;
+}
+
+.dashboard-cards {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.dashboard-card,
+.dashboard-card-2,
+.dashboard-card-3,
+.dashboard-card-4 {
+    background-color: #FFFFFF;
+    padding: 25px;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-card {
+    border-left: 6px solid #377ae6;
+}
+
+.dashboard-card-2 {
+    border-left: 6px solid #439f58;
+}
+
+.dashboard-card-3 {
+    border-left: 6px solid #583285;
+}
+
+.dashboard-card-4 {
+    border-left: 6px solid #baba53;
+}
+
+.dashboard-card h3,
+.dashboard-card-2 h3,
+.dashboard-card-3 h3,
+.dashboard-card-4 h3 {
+    color: #64748B;
+    font-size: 14px;
+    margin-bottom: 18px;
+}
+
+.dashboard-card span,
+.dashboard-card-2 span,
+.dashboard-card-3 span,
+.dashboard-card-4 span {
+    color: #1E293B;
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* Gráfico */
+.dashboard-chart {
+    width: 100%;
+    margin-top: 30px;
+    padding: 25px;
+    background-color: #FFFFFF;
+    border: 1px solid #E2E8F0;
+    border-radius: 12px;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.05);
+}
+
+.dashboard-chart h2 {
+    color: #1E293B;
+    font-size: 18px;
+    margin-bottom: 25px;
+}
+
+/* Remover contornos do gráfico */
+.dashboard-chart .recharts-wrapper,
+.dashboard-chart .recharts-surface,
+.dashboard-chart .recharts-layer,
+.dashboard-chart .recharts-bar-rectangle {
+    outline: none !important;
+}
+
+.dashboard-chart .recharts-bar-rectangle:focus,
+.dashboard-chart .recharts-bar-rectangle:focus-visible {
+    outline: none !important;
+    stroke: none !important;
+}
+
+/* Remover fundo cinza ao passar o mouse */
+.dashboard-chart .recharts-tooltip-cursor {
+    fill: transparent !important;
+    stroke: none !important;
+}
+
+/* Responsividade */
+@media (max-width: 1024px) {
+    .dashboard-cards {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    .dashboard-cards {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-chart {
+        padding: 15px;
+    }
+}

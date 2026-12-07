@@ -1,0 +1,32 @@
+.sidebar {
+    width: 250px;
+    height: 100vh;
+    background-color: #1E293B;
+    color: #FFFFFF;
+    padding: 25px 20px;
+    box-sizing: border-box;
+}
+
+.sidebar h2 {
+    font-size: 22px;
+    margin-bottom: 40px;
+}
+
+.sidebar nav {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.sidebar nav a {
+    color: #CBD5E1;
+    text-decoration: none;
+    padding: 12px;
+    border-radius: 8px;
+    transition: 0.2s;
+}
+
+.sidebar nav a:hover {
+    background-color: #334155;
+    color: #FFFFFF;
+}
